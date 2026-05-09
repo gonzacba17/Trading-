@@ -1,0 +1,29 @@
+# Ambientes virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno (¡Crítico!)
+.env
+.env.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Base de datos local (evitar subir datos privados o simulaciones)
+sports_betting/data/*.db
+sports_betting/data/*.sqlite
+sports_betting/data/*.sqlite3
+
+# Reportes y logs
+bets/
+sports_betting/dashboards/output/
+logs/
+*.log
+
+# IDEs
+.vscode/
+.idea/
